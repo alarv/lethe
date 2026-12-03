@@ -7,6 +7,11 @@
     "memory",
     "agent",
     "mcp",
+    "mcp-server",
+    "claude-code",
+    "opencode",
+    "coding-agents",
+    "agent-memory",
     "llm",
     "consolidation",
     "rag"
@@ -17,7 +22,7 @@
     "type": "git",
     "url": "git+https://github.com/alarv/lethe.git"
   },
-  "homepage": "https://github.com/alarv/lethe#readme",
+  "homepage": "https://alarv.github.io/lethe/",
   "bugs": {
     "url": "https://github.com/alarv/lethe/issues"
   },

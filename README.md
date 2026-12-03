@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="https://alarv.github.io/lethe/">site</a> ·
   <a href="#install">install</a> ·
   <a href="#what-it-does">what it does</a> ·
   <a href="docs/brain.md">how memory works</a> ·
