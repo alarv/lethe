@@ -13,6 +13,10 @@ The release workflow refuses to publish a version with no section here.
 
 ### Added
 
+- **A version tag now publishes to the official MCP Registry too.** The registry is the
+  feed directories read, and publishing it by hand after npm invited the two versions to
+  drift. The publish workflow authenticates with GitHub OIDC, verifies the pinned
+  `mcp-publisher` binary with cosign, and publishes after npm succeeds.
 - **The site is live at <https://alarv.github.io/lethe/>.** `.github/workflows/pages.yml`
   publishes `site/` on every change, so the canonical and Open Graph URLs are stable
   instead of a `SITE_URL` placeholder waiting for a manual deploy.
