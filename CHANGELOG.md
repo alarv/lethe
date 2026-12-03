@@ -13,6 +13,10 @@ The release workflow refuses to publish a version with no section here.
 
 ### Added
 
+- **A Dockerfile and `glama.json` for directory listings.** Glama builds a server from a
+  Dockerfile before it can score it, and the awesome-list entry needs that score. The image
+  builds the CLI in one stage and runs the MCP server from a production-only dependency
+  tree; `glama.json` claims the listing for `alarv`.
 - **A version tag now publishes to the official MCP Registry too.** The registry is the
   feed directories read, and publishing it by hand after npm invited the two versions to
   drift. The publish workflow authenticates with GitHub OIDC, verifies the pinned
